@@ -1,0 +1,19 @@
+[
+    {
+      "id": "1",
+      "title": "Greetings (Beginner)",
+      "level": "A1",
+      "script": "Hello! My name is Anna. What's your name?",
+      "video": null,
+      "type": "speaking"
+    },
+    {
+      "id": "2",
+      "title": "Ordering food (A2)",
+      "level": "A2",
+      "script": "I would like a cheeseburger and fries, please.",
+      "video": null,
+      "type": "speaking"
+    }
+  ]
+  

@@ -1,0 +1,87 @@
+body {
+    font-family: Inter, system-ui, Arial;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #3f78fc;
+    transition: .5s ease;
+}
+
+a:hover {
+    color: #0f172a;
+}
+
+button {
+    border: none;
+    outline: none;
+    padding: 15px 40px;
+    background: #0f172a;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 700;
+    transition: .5s ease;
+}
+
+button:hover {
+    background: #645858;
+    color: #0f172a;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    background: #0f172a;
+    color: white;
+    align-items: center;
+}
+
+.header a {
+    color: #cbd5e1;
+    margin-left: 12px;
+    text-decoration: none
+}
+
+.main {
+    padding: 24px;
+}
+
+.lessons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.lesson-card {
+    border: 1px solid #e2e8f0;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.avatar-chat {
+    border: 1px dashed #cbd5e1;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.mic-btn {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #94a3b8;
+    background: white;
+    cursor: pointer;
+}
+
+.speech-output {
+    margin-top: 8px;
+}
+
+.speaking-panel {
+    border: 1px solid #e6eef8;
+    padding: 12px;
+    border-radius: 8px;
+}
